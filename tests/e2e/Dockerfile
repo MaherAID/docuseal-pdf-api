@@ -1,7 +1,7 @@
 # Test image: end-to-end test runner and webhook receiver (Python standard library only).
 # The health check of the receiver is defined in docker-compose.yml because the same image
 # also runs the test itself, which does not listen on a port.
-FROM python:3.14-alpine@sha256:f6a589d43c42b9e7f7dc67a12d37132491f362859a5d750607710cc56da3bc72
+FROM python:3.15-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
 
 RUN adduser -D -H -u 10001 e2e
 
