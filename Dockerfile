@@ -6,7 +6,7 @@
 # ENTRYPOINT and CMD are inherited unchanged from upstream. Unlike upstream, the container
 # runs as the unprivileged user docuseal (2000:2000) that the upstream image already
 # creates; see docs/adr/0001.
-FROM docuseal/docuseal:3.3.3@sha256:28d0ca583860e2c73e5b068756023a93a325799a22da1f788355d566865dd051
+FROM docuseal/docuseal:3.4.3@sha256:c6c0c3de772b43d11399316b67cfe64c240ac4ca48a84f1e2caf50a833f1beb3
 
 # Commit of this repository; the source code link offered under AGPL-3.0 section 13 then
 # points to exactly this revision. CI passes it, local builds may leave it empty.
